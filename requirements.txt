@@ -1,0 +1,5 @@
+requests>=2.31.0
+apscheduler>=3.10.0
+python-dotenv>=1.0.0
+# 如果后期需要爬取真实动态数据，建议安装
+# playwright>=1.40.0
